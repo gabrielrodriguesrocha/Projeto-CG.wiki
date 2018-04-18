@@ -1,6 +1,6 @@
 # Compilação local
 
-Instaladas as [dependências](https://github.com/gabrielrodriguesrocha/Projeto-CG/wiki/Dependencias), basta executar `make` na pasta raiz do projeto e o executável será gerado na pasta `Build`.
+Instaladas as [dependências](https://github.com/gabrielrodriguesrocha/Projeto-CG/wiki/Dependências), basta executar `make` na pasta raiz do projeto e o executável será gerado na pasta `Build`.
 
 # Compilação _standalone_
 
