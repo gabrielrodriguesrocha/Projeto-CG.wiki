@@ -36,4 +36,4 @@ O que será gerado pelo `cmake` não é um Makefile mas sim uma solução do Vis
 
 ## Compilação _web_
 
-É JavaScript! Basta abrir o arquivo `index.html`.
+É JavaScript! Execute `python -m http.server` (no caso de Python 3) ou `python -m SimpleHTTPServer` e abra `localhost:8000/Web` em seu navegador.
