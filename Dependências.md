@@ -29,4 +29,4 @@ No caso de compilação _standalone_ é necessário clonar o repositório recurs
 
 ## Instalação _web_
 
-Como JavaScript é uma linguagem interpretada, nada precisa ser instalado.
+Como JavaScript é uma linguagem interpretada, nada precisa ser instalado como dependência em si. Porém, é necessário executar algum servidor Web pela forma como o carregamento de modelos foi implementado. Python possui um módulo de servidor HTTP muito simples que pode ser utilizado.
