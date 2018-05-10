@@ -26,7 +26,3 @@ sudo dnf install assimp-devel bullet-devel glm-devel glfw-devel
 ## Instalação _standalone_
 
 No caso de compilação _standalone_ é necessário clonar o repositório recursivamente: `git clone --recursive https://github.com/gabrielrodriguesrocha/Projeto-CG`. A ferramenta `cmake` é a única dependência para este caso.
-
-## Instalação _web_
-
-Como JavaScript é uma linguagem interpretada, nada precisa ser instalado como dependência em si. Porém, é necessário executar algum servidor Web pela forma como o carregamento de modelos foi implementado. Python possui um módulo de servidor HTTP muito simples que pode ser utilizado.
