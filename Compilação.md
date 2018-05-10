@@ -33,7 +33,3 @@ cmake -G "Visual Studio 15" ..
 cmake -G "Visual Studio 15 Win64" ..
 ```
 O que será gerado pelo `cmake` não é um Makefile mas sim uma solução do Visual Studio. Para compilar, é necessário abrir o arquivo `Dist.sln` gerado e compilar o projeto.
-
-## Compilação _web_
-
-É JavaScript! Execute `python -m http.server` (no caso de Python 3) ou `python -m SimpleHTTPServer` e abra `localhost:8000/Web` em seu navegador.
