@@ -20,7 +20,7 @@ sudo apt install libassimp-dev libbullet-dev libglm-dev libglfw3-dev
 
 ### Fedora:
 ```
-sudo dnf install assimp-devel bullet-devel glm-devel glfw-devel
+sudo dnf install assimp-devel bullet-devel glm-devel glfw-devel mesa-libGL-devel 
 ```
 
 ## Instalação _standalone_
