@@ -66,3 +66,7 @@ sudo dnf install assimp-devel bullet-devel glm-devel glfw-devel mesa-libGL-devel
 No caso de compilação _standalone_ é necessário clonar o repositório recursivamente: `git clone --recursive https://github.com/gabrielrodriguesrocha/Projeto-CG`. A ferramenta `cmake` é a única dependência para este caso.
 
 # Execução
+
+Após a compilação mencionada acima, basta efetuar um `make` na diretório inicial `.../Projeto-CG/make` e executar o projeto encontrado no diretório Build `./Projeto-CG/Build/prog`.
+
+É possível movimentar a posição da câmera por meio das teclas `WASD` e modificar sua orientação com o mouse. Adicionalmente, a tecla `R` modifica a visão para uma segunda câmera que se encontra no topo do cenário.
