@@ -8,3 +8,12 @@ Objetivos
 Funcionalidades
 ----
 
+Divisão de tarefas
+----
+
+Dificuldades
+----
+
+Bibliotecas utilizadas
+----
+
