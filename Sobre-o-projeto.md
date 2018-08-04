@@ -8,7 +8,7 @@ Têm-se como objetivos colocar em prática os conceitos vistos na matéria de Co
 
 # Divisão de tarefas
 
-O código foi majoritariamente desenvolvido pelo [Gabriel](github.com/gabrielrodriguesrocha/), com o auxílio do Breno e Henrique na documentação, wiki e alguns pontos do programa.
+O código foi majoritariamente desenvolvido pelo [Gabriel](github.com/gabrielrodriguesrocha/), com o auxílio do [Breno](github.com/donOnerb/) e [Henrique](github.com/hskodama/) na documentação, wiki e alguns pontos do programa.
 
 # Dificuldades
 
