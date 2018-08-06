@@ -7,4 +7,4 @@ Esta Wiki contém informações adicionais sobre o desenvolvimento do projeto fi
 * [Gabriel Rodrigues Rocha](github.com/gabrielrodriguesrocha/)
 * [Henrique Shinki Kodama](github.com/hskodama/)
 
-Documentações referentes ao código podem ser encontrados no próprio código do repositório.
+Documentações e detalhes referentes ao código podem ser encontrados no próprio código do repositório.
