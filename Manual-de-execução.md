@@ -69,4 +69,4 @@ No caso de compilação _standalone_ é necessário clonar o repositório recurs
 
 Após a compilação mencionada acima, basta efetuar um `make` na diretório inicial `.../Projeto-CG/make` e executar o projeto encontrado no diretório Build através de `./Projeto-CG/Build/prog`.
 
-É possível movimentar a posição da câmera por meio das teclas `WASD` e modificar sua orientação com o mouse. Adicionalmente, a tecla `R` modifica a visão para uma segunda câmera que se encontra no topo do cenário.
+É possível movimentar a posição da câmera por meio das teclas `WASD` e modificar sua orientação com o mouse. Adicionalmente, a tecla `F` modifica a visão para uma segunda câmera que se encontra no topo do cenário.
